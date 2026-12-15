@@ -32,7 +32,7 @@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 ```
 
-# zapret-reserv
+# ZAPRET_RELICT
 
 A streamlined, self-tuning fork of the `winws`-based DPI bypass wrapper (anchored on `v1.10.4` / `ALT11` architecture). 
 
