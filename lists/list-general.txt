@@ -57,3 +57,6 @@ betterttv.net
 localizeapi.com
 klipy.com
 live-video.net
+itch.io
+static.itch.io
+img.itch.zone
